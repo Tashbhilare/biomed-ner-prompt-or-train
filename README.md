@@ -1,8 +1,11 @@
 # Prompt or Train? LLMs vs. Fine-Tuned BERT for Biomedical NER
 
-CS 6120 final project, Group 115. We compare prompted LLMs (Claude, zero/few-shot with
-JSON output), zero-shot encoders (GLiNER) and fine-tuned BERT / PubMedBERT for finding
-chemicals and diseases in biomedical text (BC5CDR), measuring accuracy, cost and latency.
+CS 6120 final project, Team 115 (Soham Santra, Tanish Bhilare). We compare prompted
+open LLMs (zero-shot, guideline and 5-shot prompts with JSON output, run locally through
+Ollama and on the Groq free tier) against fine-tuned BERT-base and PubMedBERT for finding
+chemicals and diseases in biomedical text (BC5CDR), measuring strict F1, latency and cost.
+We also test a confidence cascade that sends only the encoder's uncertain sentences to an
+LLM. Final report: report/Team115_FinalReport.pdf.
 
 **Team members: start with [docs/CONTRACT.md](docs/CONTRACT.md).**
 
